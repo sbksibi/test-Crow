@@ -1,0 +1,4 @@
+<h1>{{ product.name }}</h1>
+<div>{{ product.description|safe }}</div>
+<div>{{ "<hr/>"|safe }}</div>
+{% autoescape false %}<p>{{ product.notes }}</p>{% endautoescape %}
