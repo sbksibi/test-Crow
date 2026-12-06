@@ -1,0 +1,3 @@
+<h1>#(product.name)</h1>
+<div>#unsafeHTML(product.description)</div>
+<div>#unsafeHTML("<hr/>")</div>
